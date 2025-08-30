@@ -1,0 +1,28 @@
+p{
+    color:  rgba(204, 0, 255, 0.925);
+    background-color:red;
+    font-size:100px;
+    font-weight: bolder;
+    font-style: italic;
+    padding-top:55px;
+    padding-left:65px;
+    padding-right:200px;
+    padding-bottom:100px;
+    border-radius: 20px;
+} 
+button{color: rgb(0, 255, 255);
+    background-color: rgb(238, 255, 0);
+    font-size: 100;
+    padding-left: 55px;
+    padding-bottom: 100px;
+    padding-right: 65;
+    padding-top: 88px;
+    border-radius: 20px;
+    border-color: rgb(9, 255, 0);
+    border-width: 20;
+    border-style: dotted;
+    
+
+
+    
+}
